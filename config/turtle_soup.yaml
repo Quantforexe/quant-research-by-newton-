@@ -1,0 +1,5 @@
+# Turtle Soup engine (Phase 5). Rules A-9/A-10 need user definition before use.
+enabled: false
+sweep_modes: [wick, body]        # TWS vs TBS
+formations: [one_candle, two_candle, multi_candle]
+reclaim: unspecified             # A-10 — DO NOT invent; ask for definition

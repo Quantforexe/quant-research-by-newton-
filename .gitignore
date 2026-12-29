@@ -1,0 +1,10 @@
+data/
+results/events/
+studies/fx_factor_study/results/figures/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.env
+/tmp/

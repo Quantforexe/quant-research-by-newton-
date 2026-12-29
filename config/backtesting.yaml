@@ -1,0 +1,7 @@
+# Trade simulation layer (Phase 12). Placeholders only.
+execution:
+  spread_bps: 1.0
+  slippage_bps: 0.5
+  commission_bps: 0.0
+  execution_delay_bars: 1
+ambiguity_rule: conservative   # same-candle stop+target: assume stop first

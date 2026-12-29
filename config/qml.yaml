@@ -1,0 +1,39 @@
+# QML detector configuration.
+# Defaults are ASSUMPTIONS (A-1..A-8), not confirmed rules — see
+# docs/RESEARCH_SPECIFICATION.md §4 before trusting any number derived with them.
+
+swing:
+  sensitivity: 2          # A-8: fractal bars each side
+
+htf:
+  proximity_atr: 0.25     # A-1: "reaches/interacts" tolerance, in ATR14 units
+  max_sweep_atr: 1.0      # A-1: max sweep beyond the level, in ATR14 units
+  level_types:            # levels active only AFTER their period closes
+    - prior_day_high
+    - prior_day_low
+    - prior_day_open
+    - prior_week_high
+    - prior_week_low
+    - prior_month_high
+    - prior_month_low
+
+mss:
+  mode: close             # A-3: close | wick (displacement: later phase)
+  max_bars: 40            # A-6: shoulder-confirmed -> MSS deadline
+
+retest:
+  tolerance_atr: 0.15     # A-4: how close price must come to head reference
+  max_bars: 20           # A-6: MSS -> retest deadline
+
+invalidation:
+  tolerance_atr: 0.10     # A-5: close beyond head reference by this = invalidated
+
+outcome:
+  horizon_bars: 20
+  reversal_mfe_atr: 1.0   # A-7: meaningful-reversal threshold
+  continuation_mae_atr: 1.0
+
+notes: >
+  Head reference = high (bearish) / low (bullish) of the left-shoulder formation,
+  per our model description. Classic QM retests the head extreme instead; both
+  swing IDs are stored so the variant can be tested later.

@@ -1,0 +1,31 @@
+# Instruments for which Yahoo daily OHLC was verified reachable (2026-12-30).
+# Twelve Data requires a user API key and is not configured.
+
+fx_daily:
+  - EURUSD
+  - GBPUSD
+  - USDJPY
+  - USDCHF
+  - AUDUSD
+  - USDCAD
+  - NZDUSD
+  - EURGBP
+  - EURJPY
+  - EURCHF
+  - GBPJPY
+  - GBPAUD
+  - GBPCHF
+  - AUDJPY
+  - AUDNZD
+  - CADJPY
+  - CHFJPY
+  - NZDJPY
+  - EURAUD
+  - EURCAD
+  - EURNZD
+  - AUDCAD
+  - USDMXN
+  - USDZAR
+  - USDTRY
+
+crypto: {}   # binance symbols to be added in Phase 2+ (BTCUSDT etc.)

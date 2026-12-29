@@ -1,0 +1,5 @@
+# SMT divergence engine (Phase 6). Correlation threshold needs user definition.
+enabled: false
+pairs: []                        # e.g. [EURUSD/GBPUSD, AUDUSD/NZDUSD]
+correlation_min: unspecified     # A-9 — DO NOT invent
+swing_pairing_window: unspecified

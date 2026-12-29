@@ -1,0 +1,14 @@
+# Global settings. All A-n IDs refer to docs/RESEARCH_SPECIFICATION.md §4.
+
+data:
+  provider: yahoo            # yahoo | binance (twelvedata needs API key)
+  cache_dir: data/raw
+  timezone_store: UTC        # canonical storage timezone
+
+research:
+  sample_start: "2007-01-01"
+  sample_end: "2026-12-30"
+
+integrity:
+  max_gap_days: 5            # gaps larger than this are flagged in reports
+  drop_invalid_ohlc: true
