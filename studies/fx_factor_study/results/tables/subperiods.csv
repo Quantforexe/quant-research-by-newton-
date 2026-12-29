@@ -1,0 +1,6 @@
+,sharpe_2007s,sharpe_2017s
+EW basket (buy&hold),-0.09,0.06
+TSMOM 63d,-0.15,-0.28
+TSMOM 63d vol-targeted,0.12,-0.27
+TSMOM ensemble (21/63/126/252),-0.09,-0.32
+"Z-score reversal (20d, +/-2z)",0.34,0.14
