@@ -1,5 +1,6 @@
 data/
 results/events/
+results/edge_study/raw/
 studies/fx_factor_study/results/figures/
 __pycache__/
 *.pyc
